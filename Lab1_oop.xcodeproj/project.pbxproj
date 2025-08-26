@@ -8,10 +8,30 @@
 
 /* Begin PBXBuildFile section */
 		7756EAA12E5D8751009CE28C /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7756EAA02E5D8751009CE28C /* main.cpp */; };
+		7756EAAE2E5D94D5009CE28C /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7756EAAD2E5D94D5009CE28C /* main.cpp */; };
+		7756EAB92E5D971A009CE28C /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7756EAB82E5D971A009CE28C /* main.cpp */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
 		7756EA9B2E5D8751009CE28C /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		7756EAA92E5D94D5009CE28C /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		7756EAB42E5D971A009CE28C /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = /usr/share/man/man1/;
@@ -25,10 +45,28 @@
 /* Begin PBXFileReference section */
 		7756EA9D2E5D8751009CE28C /* Lab1_oop */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = Lab1_oop; sourceTree = BUILT_PRODUCTS_DIR; };
 		7756EAA02E5D8751009CE28C /* main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
+		7756EAAB2E5D94D5009CE28C /* problem2 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = problem2; sourceTree = BUILT_PRODUCTS_DIR; };
+		7756EAAD2E5D94D5009CE28C /* main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
+		7756EAB62E5D971A009CE28C /* problem3 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = problem3; sourceTree = BUILT_PRODUCTS_DIR; };
+		7756EAB82E5D971A009CE28C /* main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		7756EA9A2E5D8751009CE28C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7756EAA82E5D94D5009CE28C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7756EAB32E5D971A009CE28C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -42,6 +80,8 @@
 			isa = PBXGroup;
 			children = (
 				7756EA9F2E5D8751009CE28C /* Lab1_oop */,
+				7756EAAC2E5D94D5009CE28C /* problem2 */,
+				7756EAB72E5D971A009CE28C /* problem3 */,
 				7756EA9E2E5D8751009CE28C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -50,6 +90,8 @@
 			isa = PBXGroup;
 			children = (
 				7756EA9D2E5D8751009CE28C /* Lab1_oop */,
+				7756EAAB2E5D94D5009CE28C /* problem2 */,
+				7756EAB62E5D971A009CE28C /* problem3 */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -60,6 +102,22 @@
 				7756EAA02E5D8751009CE28C /* main.cpp */,
 			);
 			path = Lab1_oop;
+			sourceTree = "<group>";
+		};
+		7756EAAC2E5D94D5009CE28C /* problem2 */ = {
+			isa = PBXGroup;
+			children = (
+				7756EAAD2E5D94D5009CE28C /* main.cpp */,
+			);
+			path = problem2;
+			sourceTree = "<group>";
+		};
+		7756EAB72E5D971A009CE28C /* problem3 */ = {
+			isa = PBXGroup;
+			children = (
+				7756EAB82E5D971A009CE28C /* main.cpp */,
+			);
+			path = problem3;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -82,6 +140,40 @@
 			productReference = 7756EA9D2E5D8751009CE28C /* Lab1_oop */;
 			productType = "com.apple.product-type.tool";
 		};
+		7756EAAA2E5D94D5009CE28C /* problem2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7756EAAF2E5D94D5009CE28C /* Build configuration list for PBXNativeTarget "problem2" */;
+			buildPhases = (
+				7756EAA72E5D94D5009CE28C /* Sources */,
+				7756EAA82E5D94D5009CE28C /* Frameworks */,
+				7756EAA92E5D94D5009CE28C /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = problem2;
+			productName = problem2;
+			productReference = 7756EAAB2E5D94D5009CE28C /* problem2 */;
+			productType = "com.apple.product-type.tool";
+		};
+		7756EAB52E5D971A009CE28C /* problem3 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7756EABA2E5D971A009CE28C /* Build configuration list for PBXNativeTarget "problem3" */;
+			buildPhases = (
+				7756EAB22E5D971A009CE28C /* Sources */,
+				7756EAB32E5D971A009CE28C /* Frameworks */,
+				7756EAB42E5D971A009CE28C /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = problem3;
+			productName = problem3;
+			productReference = 7756EAB62E5D971A009CE28C /* problem3 */;
+			productType = "com.apple.product-type.tool";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -92,6 +184,12 @@
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
 					7756EA9C2E5D8751009CE28C = {
+						CreatedOnToolsVersion = 15.0.1;
+					};
+					7756EAAA2E5D94D5009CE28C = {
+						CreatedOnToolsVersion = 15.0.1;
+					};
+					7756EAB52E5D971A009CE28C = {
 						CreatedOnToolsVersion = 15.0.1;
 					};
 				};
@@ -110,6 +208,8 @@
 			projectRoot = "";
 			targets = (
 				7756EA9C2E5D8751009CE28C /* Lab1_oop */,
+				7756EAAA2E5D94D5009CE28C /* problem2 */,
+				7756EAB52E5D971A009CE28C /* problem3 */,
 			);
 		};
 /* End PBXProject section */
@@ -120,6 +220,22 @@
 			buildActionMask = 2147483647;
 			files = (
 				7756EAA12E5D8751009CE28C /* main.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7756EAA72E5D94D5009CE28C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7756EAAE2E5D94D5009CE28C /* main.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7756EAB22E5D971A009CE28C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7756EAB92E5D971A009CE28C /* main.cpp in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -257,6 +373,38 @@
 			};
 			name = Release;
 		};
+		7756EAB02E5D94D5009CE28C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		7756EAB12E5D94D5009CE28C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		7756EABB2E5D971A009CE28C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		7756EABC2E5D971A009CE28C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -274,6 +422,24 @@
 			buildConfigurations = (
 				7756EAA52E5D8751009CE28C /* Debug */,
 				7756EAA62E5D8751009CE28C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7756EAAF2E5D94D5009CE28C /* Build configuration list for PBXNativeTarget "problem2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7756EAB02E5D94D5009CE28C /* Debug */,
+				7756EAB12E5D94D5009CE28C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7756EABA2E5D971A009CE28C /* Build configuration list for PBXNativeTarget "problem3" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7756EABB2E5D971A009CE28C /* Debug */,
+				7756EABC2E5D971A009CE28C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
